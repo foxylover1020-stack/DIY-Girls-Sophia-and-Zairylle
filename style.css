@@ -85,14 +85,14 @@
    Change a variable once here, and every place that uses it changes. */
 :root {
     /* ----- Your assistant's main colors ----- */
-    --primary-color: #4721a7;   /* Main brand color (deep violet). Used in the header gradient, user message bubbles, buttons, the outline around a box you click into, and the 1st typing dot. */
-    --secondary-color: #0f050d; /* Partner color (almost black). It is the second half of every gradient (header, user bubbles, buttons) and the 2nd typing dot. Try a bright color like #e05cc8 (pink) for a bolder look. */
+    --primary-color: #f28729;   /* Main brand color (deep violet). Used in the header gradient, user message bubbles, buttons, the outline around a box you click into, and the 1st typing dot. */
+    --secondary-color: #964702; /* Partner color (almost black). It is the second half of every gradient (header, user bubbles, buttons) and the 2nd typing dot. Try a bright color like #e05cc8 (pink) for a bolder look. */
     --accent: #ffd166;          /* Highlight color (sunny yellow). Used for headings inside the bot's replies and the 3rd typing dot. */
 
     /* ----- Backgrounds & text ----- */
-    --background: #0f1030;      /* The color behind the whole page (dark navy). */
-    --surface: #1b1d44;         /* The color of the big cards: the chat box. */
-    --surface-2: #262a5a;       /* A slightly lighter color for "inner" areas: the bot's message bubbles and the typing boxes. */
+    --background: #b3631d;      /* The color behind the whole page (dark navy). */
+    --surface: #c46a1b;         /* The color of the big cards: the chat box. */
+    --surface-2: #9e5515;       /* A slightly lighter color for "inner" areas: the bot's message bubbles and the typing boxes. */
     --text-primary: #f2f1ff;    /* Main text color (almost white). If you make the backgrounds light, make this dark! */
     --text-secondary: #a7abdb;  /* Softer text color (light lavender) for labels and small notes. */
 
@@ -105,7 +105,7 @@
        3. Search "Picture version" and uncomment the two rules under it
           (one for the top badge, one for the bot's messages).
        To go back to an emoji, undo all three steps. */
-    --bot-face: url("assets/OIP.jpeg"); /* Your picture: the folder name, a slash, then the file name. */
+    --bot-face: url("assets/emoGuy.jpg"); /* Your picture: the folder name, a slash, then the file name. */
 
     /* ----- Motion ----- */
     --transition-speed: 0.25s;  /* How fast things smoothly change, like a button lifting when you hover over it. Bigger = slower (try 0.6s). */
@@ -131,7 +131,7 @@
 
 /* body is the whole visible page. */
 body {
-    font-family: 'Nunito', 'Segoe UI', system-ui, sans-serif; /* The font for all text. The browser uses the first one it has. Nunito is loaded from Google Fonts in index.html; the others are backups. */
+    font-family: 'EB Garamond', 'Segoe UI', system-ui, sans-serif; /* The font for all text. The browser uses the first one it has. Nunito is loaded from Google Fonts in index.html; the others are backups. */
     color: var(--text-primary);  /* Default text color for the whole page. */
     line-height: 1.6;            /* Space between lines of text: 1.6 times the text size. Bigger = airier. */
     min-height: 100vh;           /* The page is always at least as tall as the browser window. */
@@ -142,9 +142,9 @@ body {
        radial-gradient(SIZE at LEFT-POSITION TOP-POSITION, GLOW COLOR, fades to transparent by X%).
        The first glow in the list is drawn on top. */
     background:
-        radial-gradient(60rem 60rem at 12% -10%, rgba(139, 92, 255, 0.35), transparent 60%),  /* Purple glow peeking in from the top-left. */
-        radial-gradient(50rem 50rem at 110% 10%, rgba(224, 92, 200, 0.28), transparent 55%), /* Pink glow from just off the right edge. */
-        radial-gradient(45rem 45rem at 50% 120%, rgba(255, 209, 102, 0.14), transparent 60%),/* Faint yellow glow from below the bottom. */
+        radial-gradient(60rem 60rem at 12% -10%, rgba(217, 69, 28), transparent 60%),  /* Purple glow peeking in from the top-left. */
+        radial-gradient(50rem 50rem at 110% 10%, rgba(181, 39, 24), transparent 55%), /* Pink glow from just off the right edge. */
+        radial-gradient(45rem 45rem at 50% 120%, rgba(158, 21, 21), transparent 60%),/* Faint yellow glow from below the bottom. */
         var(--background);       /* The solid background color underneath all the glows. */
     background-attachment: fixed; /* Keeps the glows still while you scroll, instead of scrolling away with the page. */
 }
@@ -351,7 +351,7 @@ body {
 /* The gray hint text shown in an empty box. */
 .config-section input::placeholder,
 .config-section textarea::placeholder {
-    color: rgba(167, 171, 219, 0.6); /* Lavender at 60% solid, so it looks faded compared to real text. */
+    color: rgba(230, 160, 119); /* Lavender at 60% solid, so it looks faded compared to real text. */
 }
 
 /* How a box looks while you are typing in it (:focus). */
@@ -359,8 +359,8 @@ body {
 .config-section textarea:focus {
     outline: none;              /* Removes the browser's default outline (we draw our own below). */
     border-color: var(--primary-color); /* The border turns your primary color. */
-    background: #20244f;        /* The fill gets slightly darker. */
-    box-shadow: 0 0 0 4px rgba(139, 92, 255, 0.22); /* A soft 4px purple glow ring around the box. */
+    background: #873301;        /* The fill gets slightly darker. */
+    box-shadow: 0 0 0 4px rgba(135, 28, 1); /* A soft 4px purple glow ring around the box. */
 }
 
 /* Extra rules just for the big multi-line box (System Prompt). */
